@@ -1,0 +1,23 @@
+# Segredos e variáveis de ambiente
+.env
+.streamlit/secrets.toml
+
+# Banco de dados gerado automaticamente
+rag_llm.db
+chroma_db/
+
+# Ambiente virtual Python
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
